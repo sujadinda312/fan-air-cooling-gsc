@@ -1,0 +1,14 @@
+# MATLAB / Simulink
+*.asv
+*.autosave
+*.slxc
+*.mex*
+slprj/
+codegen/
+*_grt_rtw/
+*_ert_rtw/
+*.log
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
