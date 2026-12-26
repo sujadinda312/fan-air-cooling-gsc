@@ -108,3 +108,6 @@ The wall holds about 95% of the total heat capacity.
 ## 5. What I learned
 
 (Write 4 to 6 sentences in your own words: what each model contains, why the Simulink example cannot show night purge, what the heater-off test showed, and one thing you predicted wrongly.)
+
+*(TODO: Screenshot diagram blok model referensi akan ditambahkan)*
+
