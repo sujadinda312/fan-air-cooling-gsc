@@ -77,12 +77,3 @@
 | Heater | `HeaterAirFlow`, `THeater`, `min_temp`, `max_temp` | 1, 50, 18, 23 | kg/s, °C, °C, °C | flow, temp, hysteresis band |
 | Other | `TinIC`, `cost` | 20, 2.5e-8 | °C, $/J | initial temp & cost |
 ```[cite: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
-
-Kalau kamu mau, kamu bisa:
-1. Tempel teks di atas ke `docs/reference_models.md`
-2. Masukkan 5 gambar utama itu ke `docs/reference/img/` dengan nama sesuai link di atas
-3. Lalu push update kecil:
-   ```powershell
-   git add docs/reference_models.md docs/reference/img
-   git commit -m "Add reference model notes and screenshots (#6)"
-   git push
